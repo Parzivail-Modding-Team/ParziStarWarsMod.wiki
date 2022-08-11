@@ -8,7 +8,7 @@ There are a multitude of structures for the player to explore.  Each planet has 
 
 **Structure List**
 
-**1. [Tatooine](http://parzivail.com/mods/pswg/img/maps/Tatooine%20Map.png)**
+**1. [Tatooine](https://pswg.dev/img/maps/Tatooine%20Map.png)**
 
 * Mos Eisley: A wretched hive of scum and villainy and home to many traders and merchants.
 
@@ -22,7 +22,7 @@ There are a multitude of structures for the player to explore.  Each planet has 
 
 * Sandcrawlers: The mobile home and workshop of the Jawas.
 
-**2. [Hoth](http://parzivail.com/mods/pswg/img/maps/Hoth%20Map.png)**
+**2. [Hoth](https://pswg.dev/img/maps/Hoth%20Map.png)**
 
 * Echo Base (Rebel): A very large, hidden Rebel Base.
 
@@ -30,13 +30,13 @@ There are a multitude of structures for the player to explore.  Each planet has 
 
 * Imperial Outposts (Imperial): Forward Operating Bases for Imperial troops.
 
-**3. [Yavin 4](http://parzivail.com/mods/pswg/img/maps/Yavin%204%20Map.png)**
+**3. [Yavin 4](https://pswg.dev/img/maps/Yavin%204%20Map.png)**
 
 * The Great Temple (Rebel): The Headquarters of the Rebels, an ancient temple built by the Massassis.
 
 * Temple Ruins: Secret place and part of the Sith Questline.
 
-**4. [Endor](http://parzivail.com/mods/pswg/img/maps/Endor%20Map.png)**
+**4. [Endor](https://pswg.dev/img/maps/Endor%20Map.png)**
 
 * Imperial Headquarters (Imperial): The main base of the Empire.
 
@@ -46,7 +46,7 @@ There are a multitude of structures for the player to explore.  Each planet has 
 
 * Rebel Outposts (Rebel): Small outposts for the Rebel Commando Units.
 
-**5. [Ilum](http://parzivail.com/mods/pswg/img/maps/Ilum%20Map.png)**
+**5. [Ilum](https://pswg.dev/img/maps/Ilum%20Map.png)**
 
 * Jedi Temple (Jedi): Where the last remaining Jedi go to harvest their Kyber Crystals.
 
